@@ -2,10 +2,10 @@ Additional requirements: AMD Ryzen AI Python environment
 
 Model: https://huggingface.co/amd/yolov8m/blob/main/yolov8m.onnx
 
-Program: video_youtube.py --url "YouTube url"
+Program: video_inference.py[--url "YouTube url"
 
 
-Detects objects in a Youtube stream passed as a parameter.
+Detects objects in a video stream.
 
 <img width="3204" height="1821" alt="Screenshot 2025-12-26 122722" src="https://github.com/user-attachments/assets/18a6c8d6-2241-4d10-aa3b-68a7f07f23b0" />
 
